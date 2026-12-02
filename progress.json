@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:12:32.818Z",
+  "generated_at": "2026-12-02T14:12:50.722Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -1252,7 +1252,7 @@
       "url": "https://www.deep-ml.com/problems/39",
       "path": "problems/0039-implementation-of-log-softmax-function",
       "first_solved_at": "2026-12-02T14:12:31.270Z",
-      "last_pushed_at": "2026-12-02T14:12:31.270Z",
+      "last_pushed_at": "2026-12-02T14:12:49.732Z",
       "language": "python",
       "lines": 15
     }
