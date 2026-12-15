@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**109** solved · 105 problems · 1 labs · 3 math · 0 intuition
+**110** solved · 106 problems · 1 labs · 3 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -110,6 +110,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Running Total and Moving Average with Window Frames](https://www.deep-ml.com/problems/1116) | medium | 2026-11-15 | [solution](problems/1116-running-total-and-moving-average-with-window-frames) |
 | [Salary Difference Between Departments with Conditional Aggregation](https://www.deep-ml.com/problems/1124) | medium | 2026-11-16 | [solution](problems/1124-salary-difference-between-departments-with-conditional-aggregation) |
 | [Single Neuron with Backpropagation](https://www.deep-ml.com/problems/25) | medium | 2026-12-04 | [solution](problems/0025-single-neuron-with-backpropagation) |
+| [Tensor Puzzle: Flatten a Matrix by Indexing](https://www.deep-ml.com/problems/1284) | medium | 2026-12-15 | [solution](problems/1284-tensor-puzzle-flatten-a-matrix-by-indexing) |
 | [Top-3 Salaries Per Department](https://www.deep-ml.com/problems/1111) | medium | 2026-11-14 | [solution](problems/1111-top-3-salaries-per-department) |
 | [Top-N Most Profitable Companies with DENSE_RANK](https://www.deep-ml.com/problems/1123) | medium | 2026-11-16 | [solution](problems/1123-top-n-most-profitable-companies-with-dense-rank) |
 | [Values Appearing Three or More Times Consecutively](https://www.deep-ml.com/problems/1117) | medium | 2026-11-14 | [solution](problems/1117-values-appearing-three-or-more-times-consecutively) |
