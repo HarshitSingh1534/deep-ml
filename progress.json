@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T20:56:21.147Z",
+  "generated_at": "2026-12-16T06:02:10.467Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -1424,6 +1424,19 @@
       "last_pushed_at": "2026-12-15T20:56:20.454Z",
       "language": "python",
       "lines": 13
+    },
+    "problem:112": {
+      "kind": "problem",
+      "id": "112",
+      "title": "Min-Max Scaling of Feature Values",
+      "difficulty": "easy",
+      "category": "Data Structures",
+      "url": "https://www.deep-ml.com/problems/112",
+      "path": "problems/0112-min-max-scaling-of-feature-values",
+      "first_solved_at": "2026-12-16T06:02:09.108Z",
+      "last_pushed_at": "2026-12-16T06:02:09.108Z",
+      "language": "python",
+      "lines": 14
     }
   }
 }
