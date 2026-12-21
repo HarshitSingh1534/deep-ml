@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**115** solved · 111 problems · 1 labs · 3 math · 0 intuition
+**116** solved · 112 problems · 1 labs · 3 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -13,6 +13,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Actor and Director Pairs Who Work Together Often](https://www.deep-ml.com/problems/2228) | easy | 2026-11-21 | [solution](problems/2228-actor-and-director-pairs-who-work-together-often) |
+| [Add Positional Embeddings to Token Embeddings](https://www.deep-ml.com/problems/946) | easy | 2026-12-21 | [solution](problems/0946-add-positional-embeddings-to-token-embeddings) |
 | [Add Two Numbers as Linked Lists](https://www.deep-ml.com/problems/1086) | easy | 2026-11-26 | [solution](problems/1086-add-two-numbers-as-linked-lists) |
 | [Average per group](https://www.deep-ml.com/problems/1108) | easy | 2026-11-08 | [solution](problems/1108-average-per-group) |
 | [Batch Iterator for Dataset](https://www.deep-ml.com/problems/30) | easy | 2026-10-25 | [solution](problems/0030-batch-iterator-for-dataset) |
