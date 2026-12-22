@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T08:57:22.072Z",
+  "generated_at": "2026-12-22T09:30:01.595Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -1502,6 +1502,19 @@
       "last_pushed_at": "2026-12-21T08:57:21.377Z",
       "language": "python",
       "lines": 6
+    },
+    "problem:947": {
+      "kind": "problem",
+      "id": "947",
+      "title": "Embedding Layer as One-Hot Matrix Multiplication",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/947",
+      "path": "problems/0947-embedding-layer-as-one-hot-matrix-multiplication",
+      "first_solved_at": "2026-12-22T09:30:00.455Z",
+      "last_pushed_at": "2026-12-22T09:30:00.455Z",
+      "language": "python",
+      "lines": 18
     }
   }
 }
