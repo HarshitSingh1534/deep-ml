@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T09:30:01.595Z",
+  "generated_at": "2026-12-23T09:14:20.757Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -1515,6 +1515,19 @@
       "last_pushed_at": "2026-12-22T09:30:00.455Z",
       "language": "python",
       "lines": 18
+    },
+    "problem:945": {
+      "kind": "problem",
+      "id": "945",
+      "title": "Token Embedding Lookup Table",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/945",
+      "path": "problems/0945-token-embedding-lookup-table",
+      "first_solved_at": "2026-12-23T09:14:19.563Z",
+      "last_pushed_at": "2026-12-23T09:14:19.563Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }
