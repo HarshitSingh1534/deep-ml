@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**119** solved · 115 problems · 1 labs · 3 math · 0 intuition
+**120** solved · 116 problems · 1 labs · 3 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -15,6 +15,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Actor and Director Pairs Who Work Together Often](https://www.deep-ml.com/problems/2228) | easy | 2026-11-21 | [solution](problems/2228-actor-and-director-pairs-who-work-together-often) |
 | [Add Positional Embeddings to Token Embeddings](https://www.deep-ml.com/problems/946) | easy | 2026-12-21 | [solution](problems/0946-add-positional-embeddings-to-token-embeddings) |
 | [Add Two Numbers as Linked Lists](https://www.deep-ml.com/problems/1086) | easy | 2026-11-26 | [solution](problems/1086-add-two-numbers-as-linked-lists) |
+| [Apply Dropout to Attention Weights](https://www.deep-ml.com/problems/956) | easy | 2026-12-25 | [solution](problems/0956-apply-dropout-to-attention-weights) |
 | [Average per group](https://www.deep-ml.com/problems/1108) | easy | 2026-11-08 | [solution](problems/1108-average-per-group) |
 | [Batch Iterator for Dataset](https://www.deep-ml.com/problems/30) | easy | 2026-10-25 | [solution](problems/0030-batch-iterator-for-dataset) |
 | [Binary Classification with Logistic Regression](https://www.deep-ml.com/problems/104) | easy | 2026-11-04 | [solution](problems/0104-binary-classification-with-logistic-regression) |
