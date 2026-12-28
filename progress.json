@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T11:00:17.621Z",
+  "generated_at": "2026-12-28T07:14:24.263Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -1580,6 +1580,19 @@
       "last_pushed_at": "2026-12-27T11:00:16.948Z",
       "language": "python",
       "lines": 24
+    },
+    "problem:1080": {
+      "kind": "problem",
+      "id": "1080",
+      "title": "Generate Input-Target Batches for Language Model Training",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1080",
+      "path": "problems/1080-generate-input-target-batches-for-language-model-training",
+      "first_solved_at": "2026-12-28T07:14:23.548Z",
+      "last_pushed_at": "2026-12-28T07:14:23.548Z",
+      "language": "python",
+      "lines": 9
     }
   }
 }
