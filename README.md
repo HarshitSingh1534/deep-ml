@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**123** solved · 119 problems · 1 labs · 3 math · 0 intuition
+**124** solved · 120 problems · 1 labs · 3 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -73,6 +73,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Remove duplicates with DISTINCT](https://www.deep-ml.com/problems/1105) | easy | 2026-11-08 | [solution](problems/1105-remove-duplicates-with-distinct) |
 | [Reshape Matrix](https://www.deep-ml.com/problems/3) | easy | 2026-11-09 | [solution](problems/0003-reshape-matrix) |
 | [Reverse a Singly Linked List](https://www.deep-ml.com/problems/1250) | easy | 2026-11-27 | [solution](problems/1250-reverse-a-singly-linked-list) |
+| [Run the Digit Network Forward](https://www.deep-ml.com/problems/1994) | easy | 2026-12-29 | [solution](problems/1994-run-the-digit-network-forward) |
 | [Scalar Multiplication of a Matrix](https://www.deep-ml.com/problems/5) | easy | 2026-11-10 | [solution](problems/0005-scalar-multiplication-of-a-matrix) |
 | [Scale Attention Scores by sqrt(d_k)](https://www.deep-ml.com/problems/963) | easy | 2026-12-26 | [solution](problems/0963-scale-attention-scores-by-sqrt-d-k) |
 | [SELECT all rows](https://www.deep-ml.com/problems/1101) | easy | 2026-11-08 | [solution](problems/1101-select-all-rows) |
