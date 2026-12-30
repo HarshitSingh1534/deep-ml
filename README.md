@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**124** solved · 120 problems · 1 labs · 3 math · 0 intuition
+**125** solved · 121 problems · 1 labs · 3 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -47,6 +47,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Generate a Confusion Matrix for Binary Classification](https://www.deep-ml.com/problems/75) | easy | 2026-10-29 | [solution](problems/0075-generate-a-confusion-matrix-for-binary-classification) |
 | [Generate Input-Target Batches for Language Model Training](https://www.deep-ml.com/problems/1080) | easy | 2026-12-28 | [solution](problems/1080-generate-input-target-batches-for-language-model-training) |
 | [Group by Month and Measure Days Between Dates](https://www.deep-ml.com/problems/2335) | easy | 2026-11-20 | [solution](problems/2335-group-by-month-and-measure-days-between-dates) |
+| [Handle Missing Data in pandas (dropna/fillna)](https://www.deep-ml.com/problems/1128) | easy | 2026-12-30 | [solution](problems/1128-handle-missing-data-in-pandas-dropna-fillna) |
 | [Implement a Simple Residual Block with Shortcut Connection](https://www.deep-ml.com/problems/113) | easy | 2026-12-19 | [solution](problems/0113-implement-a-simple-residual-block-with-shortcut-connection) |
 | [Implement Binary Cross-Entropy Loss](https://www.deep-ml.com/problems/263) | easy | 2026-12-07 | [solution](problems/0263-implement-binary-cross-entropy-loss) |
 | [Implement F-Score Calculation for Binary Classification](https://www.deep-ml.com/problems/61) | easy | 2026-10-29 | [solution](problems/0061-implement-f-score-calculation-for-binary-classification) |
