@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T20:28:44.093Z",
+  "generated_at": "2027-01-01T16:15:04.533Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -1632,6 +1632,19 @@
       "last_pushed_at": "2026-12-31T20:28:43.404Z",
       "language": "python",
       "lines": 21
+    },
+    "problem:1287": {
+      "kind": "problem",
+      "id": "1287",
+      "title": "Tensor Puzzle: Repeat a Vector as Rows",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1287",
+      "path": "problems/1287-tensor-puzzle-repeat-a-vector-as-rows",
+      "first_solved_at": "2027-01-01T16:14:58.968Z",
+      "last_pushed_at": "2027-01-01T16:14:58.968Z",
+      "language": "python",
+      "lines": 6
     }
   }
 }
